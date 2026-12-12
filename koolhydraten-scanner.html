@@ -16,35 +16,45 @@ p{margin:12px 0}section{background:white;border:1px solid #ccdee8;border-radius:
 a{color:#07558a;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:4px solid #ec9217;outline-offset:3px}
 .cta{display:block;color:white;background:#075e9c;text-align:center;padding:15px 8px;border-radius:10px;font-weight:bold;text-decoration:none}
 .cta:hover{background:#043f70}.action{font-size:1.06rem}.action p:last-child{margin-bottom:0}
-.pc{display:none}.qr{width:165px;float:right;margin-left:12px}.action{display:flow-root}
-@media(min-width:850px) and (pointer:fine){.pc{display:block}.mobile{display:none}}
+.pc{display:none}.qr{width:165px;max-width:100%;float:right;margin-left:12px}.action{display:flow-root}
+@media (pointer:fine){.pc{display:block}.mobile{display:none}}
 ol{list-style:none;padding:0;counter-reset:step;margin-bottom:0}li{position:relative;padding-left:44px;margin-top:16px}li:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:32px;text-align:center;line-height:32px;background:#d9eff9;color:#064979;border-radius:50%;font-weight:700}
 summary{cursor:pointer;color:#064979;font-weight:650;padding:13px 0}details{border-top:1px solid #ccdfe9}details p{margin-top:0}
 .note{border-left:5px solid #de9617;padding:12px 16px;background:#fff8e9;font-size:1.04rem}footer{margin:22px 0;font-size:1rem}
+.action h2{margin-bottom:14px;text-wrap:balance}
+.existing{background:#e5f4fc}
+.existing summary{padding-bottom:4px}
+.existing details[open] summary{padding-bottom:12px}
+@media(max-width:550px){.qr{float:none;display:block;margin:auto}}
 </style></head>
 <body>
 <header><div>Diabetes Liga Midden-Limburg</div></header>
 <main>
 <div class="title"><img src="scanner-icoon.png" alt=""><h1>Koolhydraten Scanner</h1></div>
-<section class="action" style="background:#e5f4fc"><p style="margin-top:0"><strong>App al geïnstalleerd?</strong> Tik op de app. U kunt meteen weer scannen.</p>
-<p>Ziet u <strong>‘Nieuwe versie openen’</strong>? Rond uw maaltijd af en tik op die knop.</p>
-<p>Staat onderaan in de app <strong>3.3.5</strong> of hoger? Dan bent u klaar. Ziet u een ouder nummer? Sluit de app volledig en open ze opnieuw met internetverbinding.</p></section>
 <p>Met één foto schat de app het aantal gram koolhydraten in uw maaltijd.</p>
-<section class="action" aria-label="Installatie">
+<section class="action existing">
+<h2>Hebt u de app al geïnstalleerd?</h2>
+<p>Tik op de app. U kunt meteen weer scannen.</p>
+<p>Ziet u <strong>‘Nieuwe versie openen’</strong>? Rond eerst uw maaltijd af en tik dan op die knop.</p>
+<details><summary>Hoe controleer ik mijn versie?</summary>
+<p>Onderaan in de app staat het versienummer. Bij <strong>3.3.5</strong> of hoger bent u klaar. Ziet u een ouder nummer? Sluit de app volledig en open ze opnieuw met een internetverbinding.</p></details>
+</section>
+<section class="action">
+<h2>Hebt u de app nog niet geïnstalleerd?</h2>
 <div class="mobile">
 <a class="cta" href="https://carbo-app.vercel.app/">Installeer op mijn gsm</a>
 <p>Volg de stappen voor Android of iPhone. Wacht daarna op de bevestiging.</p>
 </div>
 <div class="pc">
 <img class="qr" src="scanner-qr.svg" alt="QR-code naar de installatie van de scanner">
-<h2>Ga verder op uw gsm</h2>
+<strong>Ga verder op uw gsm</strong>
 <p>Open de camera van uw gsm, richt die op de QR-code en tik op de link die verschijnt.</p>
 <p>Of open op uw gsm <br><a href="https://carbo-app.vercel.app/">carbo-app.vercel.app</a></p>
 </div>
 
 </section>
 <section>
-<h2>Uw eerste maaltijd scannen</h2>
+<h2>Hoe gebruikt u de app?</h2>
 <ol>
 <li><strong>Maak of kies een foto.</strong><br>Zorg dat uw hele bord te zien is.</li>
 <li><strong>Vul aan wat u weet.</strong><br>Typ of spreek bijvoorbeeld ‘150 gram rijst’ in. Dit hoeft niet.</li>
