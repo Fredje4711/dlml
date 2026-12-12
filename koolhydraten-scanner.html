@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koolhydraten Scanner installeren en gebruiken | Diabetes Liga Midden-Limburg</title>
+<link rel="icon" href="scanner-icoon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f7fa;color:#143249;font:1.16rem/1.53 system-ui,sans-serif}
+header{background:#063c64;color:white;border-bottom:5px solid #35b5d4}
+header div,main{max-width:730px;margin:auto;padding:16px clamp(16px,4vw,36px)}
+header div{font-weight:650;font-size:1rem}
+h1,h2{color:#073d65;line-height:1.17;margin:0}h1{font-size:clamp(1.48rem,5vw,2.1rem);letter-spacing:-.03em}h2{font-size:1.36rem}
+.title{display:flex;align-items:center;gap:14px;margin-top:8px}.title img{width:clamp(52px,11vw,74px)}
+p{margin:12px 0}section{background:white;border:1px solid #ccdee8;border-radius:16px;padding:clamp(16px,4vw,25px);margin:18px 0}
+a{color:#07558a;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:4px solid #ec9217;outline-offset:3px}
+.cta{display:block;color:white;background:#075e9c;text-align:center;padding:15px 8px;border-radius:10px;font-weight:bold;text-decoration:none}
+.cta:hover{background:#043f70}.action{font-size:1.06rem}.action p:last-child{margin-bottom:0}
+.pc{display:none}.qr{width:165px;float:right;margin-left:12px}.action{display:flow-root}
+@media(min-width:850px) and (pointer:fine){.pc{display:block}.mobile{display:none}}
+ol{list-style:none;padding:0;counter-reset:step;margin-bottom:0}li{position:relative;padding-left:44px;margin-top:16px}li:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:32px;text-align:center;line-height:32px;background:#d9eff9;color:#064979;border-radius:50%;font-weight:700}
+summary{cursor:pointer;color:#064979;font-weight:650;padding:13px 0}details{border-top:1px solid #ccdfe9}details p{margin-top:0}
+.note{border-left:5px solid #de9617;padding:12px 16px;background:#fff8e9;font-size:1.04rem}footer{margin:22px 0;font-size:1rem}
+</style></head>
+<body>
+<header><div>Diabetes Liga Midden-Limburg</div></header>
+<main>
+<div class="title"><img src="scanner-icoon.png" alt=""><h1>Koolhydraten Scanner</h1></div>
+<p>Hoeveel koolhydraten liggen er op uw bord? Maak een foto met uw gsm. De app schat het aantal gram koolhydraten per gerecht en voor de hele maaltijd.</p>
+<section class="action" aria-label="Installatie">
+<div class="mobile">
+<a class="cta" href="https://carbo-app.vercel.app/">Installeer op mijn gsm</a>
+<p>Volg de stappen voor uw Android of iPhone. Wacht na het bevestigen even tot de installatie klaar is.</p>
+</div>
+<div class="pc">
+<img class="qr" src="scanner-qr.svg" alt="QR-code naar de installatie van de scanner">
+<h2>Ga verder op uw gsm</h2>
+<p>Open de camera van uw gsm, richt die op de QR-code en tik op de link die verschijnt.</p>
+<p>Of open op uw gsm <br><a href="https://carbo-app.vercel.app/">carbo-app.vercel.app</a></p>
+</div>
+<p><strong>Al geïnstalleerd?</strong> Tik op het pictogram <strong>KH Scanner</strong> op uw beginscherm of tussen uw apps.</p>
+</section>
+<section>
+<h2>Uw eerste maaltijd scannen</h2>
+<ol>
+<li><strong>Maak of kies een foto.</strong><br>Zorg dat uw hele bord te zien is.</li>
+<li><strong>Vul aan wat u weet.</strong><br>Bijvoorbeeld ‘150 gram gekookte rijst’. Typ dit of tik op <strong>Spreek in</strong>. U mag deze stap overslaan.</li>
+<li><strong>Tik op Analyseer maaltijd.</strong><br>Onder de foto ziet u de schatting en het bereik. Controleer of de app de gerechten en porties goed herkend heeft.</li>
+</ol>
+</section>
+<p class="note"><strong>Het resultaat blijft een schatting.</strong> Gebruik het niet als enige basis voor uw insulinedosis. Volg uw persoonlijke behandelplan.</p>
+<details><summary>Hoe verbeter ik een schatting?</summary><p>Scrol terug naar <strong>Extra informatie</strong>. Pas de portie aan of voeg een vergeten ingrediënt toe. Kies <strong>Opnieuw analyseren</strong>. Dit gebruikt één scan.</p></details>
+<details><summary>Kan ik een maaltijd bewaren?</summary><p>Tik onder het resultaat op <strong>Bewaar maaltijd</strong>. Via <strong>Maaltijden</strong> vindt u de laatste tien bewaarde foto’s en resultaten op dit toestel terug.</p></details>
+<details><summary>Wat kost het gebruik?</summary><p>U start met 50 gratis scans. Via <strong>Feedback &amp; scans</strong> kunt u uw ervaring delen. Na ontvangst van uw feedback bezorgt Freddy u een code voor onbeperkt gratis scans.</p></details>
+<details><summary>Wat gebeurt er met mijn foto?</summary><p>U hebt internet nodig. De app stuurt uw foto, toelichting en eventuele spraakopname via de server naar OpenAI voor verwerking. Fotografeer alleen de maaltijd.</p></details>
+<footer><a href="./">Terug naar de homepagina</a><p>Ontwikkeld door Freddy Sleeuwaert</p></footer>
+</main></body></html>
